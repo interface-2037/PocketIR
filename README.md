@@ -2,6 +2,10 @@
 
 An openFPGA core that turns the Analogue Pocket's built-in infrared LED into a universal TV/AV remote.
 
+[![Watch the PocketIR promo video](https://img.youtube.com/vi/hbZZnoXb5lw/maxresdefault.jpg)](https://youtu.be/hbZZnoXb5lw)
+
+▶ [Watch the promo video on YouTube](https://youtu.be/hbZZnoXb5lw)
+
 - **Built-in code library:** about 1,000 TVs, soundbars, receivers and projectors from [Flipper-IRDB](https://github.com/Lucaslhm/Flipper-IRDB) (CC0). Pick brand → device type → code set from the menu, and test each set with POWER.
 - **Learn from remote:** point your original remote at the Pocket and press a button. The core lists the library devices that match.
 - **Recent devices:** the last 20 devices you used, one menu away.
