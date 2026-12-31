@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CORE_JSONS = ["core.json", "audio.json", "data.json", "input.json",
-              "interact.json", "variants.json", "video.json"]
+              "interact.json", "variants.json", "video.json", "updaters.json"]
 
 # Lookup table: byte -> same byte with bit order reversed.
 REVERSE = bytes(int(f"{b:08b}"[::-1], 2) for b in range(256))
